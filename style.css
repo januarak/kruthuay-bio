@@ -61,8 +61,7 @@ body {
 
 .profile-content {
   text-align: center;
-  padding: 0 22px 46px;
-  padding-top: 20px;
+  padding: 20px 22px 46px;
 }
 
 .avatar {
@@ -138,6 +137,10 @@ body {
   box-shadow: 0 6px 19px #0004;
   position: relative;
   overflow: hidden;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
   transition:
     transform 0.2s,
     box-shadow 0.2s,
@@ -293,10 +296,6 @@ footer {
   .link-icon {
     width: 48px;
     height: 48px;
-  }
-
-  .link-title {
-    font-size: 14px;
   }
 
   .link-arrow {
@@ -495,3 +494,6 @@ footer {
   #snow { display: none; }
   .link-card.register:hover, .link-card.register:focus-visible { transform: none; }
 }
+
+/* ลิงก์ที่ยังไม่กำหนดปลายทางจะแสดงตามปกติ แต่กดแล้วแจ้งเตือน */
+.link-unavailable { cursor: not-allowed; opacity: .65; }
